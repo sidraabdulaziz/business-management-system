@@ -1,5 +1,5 @@
 {
-  "name": "sidradevlab/business-management-system",
+  "name": "sidraabdulaziz/business-management-system",
   "description": "Laravel business operations portfolio demonstration",
   "type": "project",
   "require": {"php": "^8.4", "laravel/framework": "^13.0", "ext-pdo": "*", "ext-pdo_mysql": "*"},

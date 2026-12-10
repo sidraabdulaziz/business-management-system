@@ -84,7 +84,7 @@ Accounts are provisioned through a CLI command, not public registration. Staff s
 **Requirements:** PHP 8.4+, Composer, Laravel 13 dependencies, MySQL 8 with InnoDB, PDO MySQL and standard Laravel-required PHP extensions (including DOM and mbstring). Use a dedicated empty local database.
 
 ```bash
-git clone https://github.com/SidraDevLab/business-management-system.git
+git clone https://github.com/sidraabdulaziz/business-management-system.git
 cd business-management-system
 composer install
 ```
@@ -112,4 +112,4 @@ This is a portfolio demonstration rather than a production accounting platform. 
 <h2 align="center">Let's Work Together</h2>
 <p align="center">PHP Development · Laravel Applications · Business Software</p>
 <p align="center"><strong><a href="https://www.fiverr.com/s/jyo2807">Hire me on Fiverr</a> · <a href="https://www.linkedin.com/in/sidra-abdul-aziz/">Connect on LinkedIn</a></strong></p>
-<p align="center">Portfolio project for <a href="https://github.com/SidraDevLab">Sidra DevLab</a></p>
+<p align="center">Portfolio project for <a href="https://github.com/sidraabdulaziz">Sidra Aziz</a></p>
